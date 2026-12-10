@@ -209,7 +209,7 @@ updateDisplay = function() {
   daily_seconds = Math.floor((working_time - daily_hours * 1000 * 3600 - daily_minutes * 1000 * 60) / 1000);
   daily_text = "Daily clocked: " + daily_hours + "h, " + daily_minutes + "m";
   if ($("#speed-display").length === 0) {
-    $($("#duplicate_data")).after("<div class = 'btn-group' id = 'speed-display'></div>")
+    $($(".btn-group:last")).after("<div class = 'btn-group' id = 'speed-display'></div>")
     setTimeout(updateDisplay, 100);
   }
   
